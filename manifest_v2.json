@@ -30,14 +30,23 @@
       "title": "请杯咖啡",
       "url": "https://afdian.com/a/komoridev",
       "icon": "link-simple"
+    },
+    {
+      "title": "官网",
+      "url": "https://kovela.komoridevs.icu/",
+      "icon": "link-simple"
     }
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -65,10 +74,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -96,10 +109,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -127,10 +144,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -158,10 +179,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -189,10 +214,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -220,10 +249,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -251,10 +284,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -282,10 +319,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -313,10 +354,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -344,10 +389,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -375,10 +424,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -406,10 +459,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -437,10 +494,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -468,10 +529,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
@@ -499,10 +564,14 @@
       ]
     },
     "xmws3": {
-      "version": "1.3.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.3.0.rpk",
-      "versionCode": 6,
+      "version": "1.4.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
+      "versionCode": 7,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
+        },
         {
           "version": "1.3.0",
           "content": "💡 防重启冷知识：游戏过程中点击暂停 -> 返回首页 -> 重进游戏可规避重启\n\n- 🚑️ 水果图片格式换回 `.png`\n- 🐛 修复水果皮肤偶尔在自定义图和默认图之间来回切换\n- 💄 暂停改为全屏页面\n- ✨ 新增每日签到和道具系统\n- 💄 “更多” 页重新排版"
