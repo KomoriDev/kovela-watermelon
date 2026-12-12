@@ -39,10 +39,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -74,10 +78,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -109,10 +117,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -144,10 +156,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -179,10 +195,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -214,10 +234,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -249,10 +273,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -284,10 +312,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -319,10 +351,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -354,10 +390,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -389,10 +429,14 @@
       ]
     },
     "xmws5": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -424,10 +468,14 @@
       ]
     },
     "xmws541": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -459,10 +507,14 @@
       ]
     },
     "xmws4": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -494,10 +546,14 @@
       ]
     },
     "xmws441": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -529,10 +585,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -564,10 +624,14 @@
       ]
     },
     "xmws3": {
-      "version": "1.4.0",
-      "file_name": "downloads/com.komoridev.watermelon.release.1.4.0.rpk",
-      "versionCode": 7,
+      "version": "1.5.0",
+      "file_name": "downloads/com.komoridev.watermelon.release.1.5.0.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.5.0",
+          "content": "- ✨ 接入 Kovela 排行榜服务"
+        },
         {
           "version": "1.4.0",
           "content": "- ✨ 新增累计合成大西瓜数，首页与最高分一起显示；合成时立即记录，中途重开的对局也算"
@@ -605,6 +669,10 @@
         {
           "type": "plugin",
           "id": "合成大西瓜自定义工具"
+        },
+        {
+          "type": "plugin",
+          "id": "Kovela"
         }
       ]
     }
